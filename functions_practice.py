@@ -13,6 +13,7 @@ def print_table(n):
     for i in range(1, 10):
         print(f"{n} x {i} = {n * i}")
 
+
 def main():
     print("25°C =", celsius_to_fahrenheit(25), "°F")
     print("77°F =", round(fahrenheit_to_celsius(77), 2), "°C")
@@ -21,7 +22,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-# 測試這三個函式
-print("25°C =", celsius_to_fahrenheit(25), "°F")
-print("77°F =", round(fahrenheit_to_celsius(77), 2), "°C")
-print_table(7)
